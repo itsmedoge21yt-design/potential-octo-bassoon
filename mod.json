@@ -1,0 +1,10 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091" },
+  "id": "yourname.simple_editor_sounds",
+  "name": "Simple Editor Sounds",
+  "version": "v1.0.0",
+  "developer": "YourName",
+  "description": "Adds sounds to the editor.",
+  "resources": { "files": ["sounds/*.wav"] }
+}
