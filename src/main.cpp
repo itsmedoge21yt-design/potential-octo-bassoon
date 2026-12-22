@@ -41,7 +41,7 @@ class $modify(EditorUI) {
         if (had) play("deselect.wav"_spr);
     }
     void moveObject(GameObject* o, CCPoint offset) { EditorUI::moveObject(o, offset); play("move.wav"_spr); }
-    void rotateObjects(CCArray* objs, float angle, CCPoint pivot) { EditorUI::rotateObjects(objs, angle, pivot); play("rotate.wav"_spr); }
+    void rotateObjects(CCArray* objs, float angle, CCPoint pivot, bool lock) { EditorUI::rotateObjects(objs, angle, pivot, lock); play("rotate.wav"_spr); }
     void onGroupSticky(CCObject* s) { EditorUI::onGroupSticky(s); play("link.wav"_spr); }
     void onUngroupSticky(CCObject* s) { EditorUI::onUngroupSticky(s); play("unlink.wav"_spr); }
     void toggleMode(CCObject* s) { EditorUI::toggleMode(s); play("tab.wav"_spr); }
